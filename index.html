@@ -1,76 +1,98 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>我的作品集 · 个人博客</title>
+  <title>northye 的个人网站</title>
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
   <header class="site-header">
     <nav class="nav container">
-      <a class="brand" href="index.html"><span class="logo-dot"></span>我的作品集</a>
+      <a class="brand" href="index.html"><span class="logo">N</span>northye</a>
       <ul class="nav-links">
         <li><a href="index.html" class="active">首页</a></li>
-        <li><a href="#projects">作品</a></li>
-        <li><a href="#about">关于</a></li>
+        <li><a href="usefultools.html">实用工具</a></li>
+        <li><a href="filedownload.html">文件下载</a></li>
+        <li><a href="artshare.html">作品集</a></li>
+        <li><a href="friendlink.html">友链</a></li>
+        <li><a href="statistics.html">统计</a></li>
+        <li><a href="agreement.html">协议</a></li>
+        <li><button id="skinToggle" class="theme-toggle"><span class="dot"></span><span>纯白</span></button></li>
+        <li><button id="themeToggle" class="theme-toggle"><span class="dot"></span><span>浅色</span></button></li>
       </ul>
     </nav>
   </header>
-
-  <main class="container">
-    <!-- Hero -->
-    <section class="hero">
-      <h1>你好，欢迎来到我的个人作品集</h1>
-      <p class="tagline">这里存放我亲手做的东西。目前主要在做迷你世界相关的工具，用积木的方式让编程变得简单直观。</p>
-      <div class="meta">
-        <span>🛠️ 持续更新</span>
-        <span>🧩 1 件作品</span>
-        <span>📅 2026 年</span>
-      </div>
-    </section>
-
-    <!-- 作品 -->
-    <section class="section" id="projects">
-      <div class="section-head">
-        <h2>我的作品</h2>
-        <span class="sub">点击卡片查看详情</span>
-      </div>
-
-      <div class="project-grid">
-        <a class="project-card" href="project-mini-block-lua.html">
-          <span class="badge">Windows 桌面工具</span>
-          <h3>🧱 迷你积木编程</h3>
-          <p>基于 Blockly + Electron 的积木式 Lua 代码生成器，为迷你世界 UGC3.0 编写脚本，拖拽积木即可生成可运行代码，内置 600+ API 积木。</p>
-          <div class="foot">
-            <span>积木式编程 · 免安装</span>
-            <span class="go">查看详情 →</span>
+  <main class="site-main">
+    <div class="container">
+      <!-- Hero -->
+      <section class="page-hero">
+        <div class="page-hero-inner">
+          <h1>你好，我是 northye</h1>
+          <p class="desc">这是我的个人功能网站。这里存放我做的工具、文件下载与作品集，专注迷你世界生态与实用小工具。</p>
+          <div class="meta-chips">
+            <span class="meta-chip">🛠️ 持续更新</span>
+            <span class="meta-chip">🧩 1 件作品</span>
+            <span class="meta-chip">📅 2026 年</span>
           </div>
-        </a>
-      </div>
-    </section>
+        </div>
+      </section>
 
-    <!-- 关于 -->
-    <section class="section" id="about">
-      <div class="section-head">
-        <h2>关于我</h2>
-      </div>
-      <div class="panel">
-        <h3>👋 我是谁</h3>
-        <p style="color:var(--text-dim);">一个喜欢做小工具的开发者，主要关注迷你世界生态，把复杂的事情做得简单、好玩。这里的每一件作品都是我自己动手完成并打包好的。</p>
-        <ul style="margin-top:14px;">
-          <li>专注方向：迷你世界脚本工具、积木式编程</li>
-          <li>当前作品：迷你积木编程（Blockly 积木式 Lua 生成器）</li>
-          <li>发布方式：免安装便携版，GitHub Releases 下载解压即可用</li>
-        </ul>
-      </div>
-    </section>
+      <!-- 最近更新 -->
+      <section style="margin-bottom:30px;">
+        <div style="display:flex;align-items:baseline;justify-content:space-between;margin-bottom:16px;">
+          <h2 style="font-size:22px;">最近更新</h2>
+          <a href="artshare.html" style="font-size:14px;">查看作品集 →</a>
+        </div>
+        <div class="post-list">
+          <div class="card post-item">
+            <h3><a href="artshare.html">迷你积木编程 (Mini Block Lua)</a></h3>
+            <p class="post-excerpt">基于 Google Blockly + Electron 的积木式 Lua 代码生成器，为迷你世界 UGC3.0 编写脚本，拖拽积木即可生成可运行代码，内置 600+ API 积木。</p>
+            <div class="post-meta"><span>📅 2026-11-29</span><span>🏷️ 桌面工具</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 功能入口 -->
+      <section style="margin-bottom:30px;">
+        <h2 style="font-size:22px;margin-bottom:16px;">功能导航</h2>
+        <div class="card-grid">
+          <a class="item-card" href="usefultools.html">
+            <div class="item-icon">🧰</div>
+            <div class="item-body"><div class="item-title">实用工具</div><div class="item-desc">在线小工具集合</div></div>
+          </a>
+          <a class="item-card" href="filedownload.html">
+            <div class="item-icon">📥</div>
+            <div class="item-body"><div class="item-title">文件下载</div><div class="item-desc">便携版工具下载</div></div>
+          </a>
+          <a class="item-card" href="artshare.html">
+            <div class="item-icon">🎨</div>
+            <div class="item-body"><div class="item-title">作品集</div><div class="item-desc">我的项目展示</div></div>
+          </a>
+          <a class="item-card" href="friendlink.html">
+            <div class="item-icon">🔗</div>
+            <div class="item-body"><div class="item-title">友链</div><div class="item-desc">友情链接</div></div>
+          </a>
+          <a class="item-card" href="statistics.html">
+            <div class="item-icon">📊</div>
+            <div class="item-body"><div class="item-title">统计</div><div class="item-desc">网站数据</div></div>
+          </a>
+        </div>
+      </section>
+    </div>
   </main>
-
   <footer class="site-footer">
     <div class="container">
-      © 2026 · 我的作品集 · 用心做工具
+      © 2026 northye · 个人功能网站
+      <div class="links">
+        <a href="index.html">首页</a>
+        <a href="usefultools.html">实用工具</a>
+        <a href="artshare.html">作品集</a>
+        <a href="friendlink.html">友链</a>
+      </div>
     </div>
   </footer>
+  <button id="backTop" class="back-top" title="返回顶部">↑</button>
+  <script src="js/app.js"></script>
 </body>
 </html>
