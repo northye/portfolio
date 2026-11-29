@@ -3,120 +3,72 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>迷你积木编程 · 我的作品集</title>
+  <title>迷你积木编程 · northye</title>
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
   <header class="site-header">
     <nav class="nav container">
-      <a class="brand" href="index.html"><span class="logo-dot"></span>我的作品集</a>
+      <a class="brand" href="index.html"><span class="logo">N</span>northye</a>
       <ul class="nav-links">
         <li><a href="index.html">首页</a></li>
-        <li><a href="index.html#projects">作品</a></li>
-        <li><a href="index.html#about">关于</a></li>
+        <li><a href="usefultools.html">实用工具</a></li>
+        <li><a href="filedownload.html">文件下载</a></li>
+        <li><a href="artshare.html">作品集</a></li>
+        <li><a href="friendlink.html">友链</a></li>
+        <li><a href="statistics.html">统计</a></li>
+        <li><a href="agreement.html">协议</a></li>
+        <li><button id="skinToggle" class="theme-toggle"><span class="dot"></span><span>纯白</span></button></li>
+        <li><button id="themeToggle" class="theme-toggle"><span class="dot"></span><span>浅色</span></button></li>
       </ul>
     </nav>
   </header>
-
-  <main class="container">
-    <div class="breadcrumb">
-      <a href="index.html">首页</a> / <a href="index.html#projects">作品</a> / <span>迷你积木编程</span>
-    </div>
-
-    <!-- 项目头 -->
-    <section class="project-hero">
-      <span class="badge">Windows 桌面工具 · 免安装便携版</span>
-      <h1>🧱 迷你积木编程 <span style="font-size:18px;color:var(--text-faint);font-weight:400;">Mini Block Lua</span></h1>
-      <p class="desc">一个积木式（Block-based）Lua 代码生成器桌面软件，用于为迷你世界 UGC3.0 编写脚本。拖拽积木即可自动生成可运行的 Lua 脚本，无需手写代码。基于开源 Google Blockly + Electron，内置迷你世界 UGC3.0 官方 API。</p>
-
-      <div class="download-box">
-        <a class="btn btn-primary" href="https://github.com/northye/portfolio/releases/download/v1.0.0/-win64-.zip" target="_blank" rel="noopener">⬇️ 下载便携版（约 113 MB）</a>
-        <div class="download-meta">
-          <div>解压即用 · 无需安装 · 免管理员权限</div>
-          <div>Windows 64 位 · 文件大小 113.1 MB · 来自 GitHub Releases</div>
+  <main class="site-main">
+    <section class="page-hero">
+      <div class="page-hero-inner container">
+        <h1>迷你积木编程</h1>
+        <p class="desc">基于 Google Blockly + Electron 的积木式 Lua 代码生成器，为迷你世界 UGC3.0 编写脚本。</p>
+        <div class="meta-chips">
+          <span class="meta-chip">🏷️ 桌面工具</span>
+          <span class="meta-chip">🖥️ Windows</span>
         </div>
       </div>
     </section>
-
-    <!-- 功能特性 -->
-    <section class="section">
-      <div class="section-head">
-        <h2>功能特性</h2>
-      </div>
-      <div class="feature-grid">
-        <div class="feature-item"><div class="icon">🧩</div><h4>积木式编程</h4><p>拖拽积木拼接，实时生成 Lua 代码，无需手写。</p></div>
-        <div class="feature-item"><div class="icon">📦</div><h4>API 全覆盖</h4><p>22 个服务模块，600+ 个接口积木，迷你世界官方 API。</p></div>
-        <div class="feature-item"><div class="icon">🗂️</div><h4>二级分类工具箱</h4><p>事件与函数库按模块分组，找积木一目了然。</p></div>
-        <div class="feature-item"><div class="icon">🇨🇳</div><h4>全中文界面</h4><p>所有积木、函数、事件、参数、枚举均翻译为中文。</p></div>
-        <div class="feature-item"><div class="icon">⚡</div><h4>触发器事件</h4><p>172 个 TriggerEvent 事件积木，自动生成注册代码。</p></div>
-        <div class="feature-item"><div class="icon">🔢</div><h4>101 个枚举</h4><p>FaceDir、WorldType、KeyCode 等以下拉框选择。</p></div>
-        <div class="feature-item"><div class="icon">🔍</div><h4>ID 库</h4><p>27,466 个官方 ID，按 13 分类，可搜索一键复制。</p></div>
-        <div class="feature-item"><div class="icon">🔁</div><h4>控制流</h4><p>if / 循环 / 数学 / 文本 / 变量。</p></div>
-        <div class="feature-item"><div class="icon">📤</div><h4>一键导出</h4><p>导出 Script.lua，放入脚本组件即可运行。</p></div>
-        <div class="feature-item"><div class="icon">💾</div><h4>工程保存</h4><p>保存 / 加载 .json 积木工程。</p></div>
-      </div>
-    </section>
-
-    <!-- 使用方法 -->
-    <section class="section">
-      <div class="section-head">
-        <h2>使用方法</h2>
+    <div class="container container-narrow">
+      <article class="panel">
+        <h3>项目简介</h3>
+        <p>迷你积木编程是一款积木式 Lua 代码生成器。它把迷你世界 UGC3.0 的复杂 API 封装成拖拽积木，让不熟悉代码的创作者也能通过拼积木的方式生成可运行的 Lua 脚本，内置 22 个服务模块、600+ API 积木、172 个触发器事件，覆盖 27,466 个官方 ID。</p>
       </div>
       <div class="panel">
-        <h3>🖱️ 三步开始</h3>
+        <h3>功能特点</h3>
         <ul>
-          <li>下载便携版压缩包，解压到一个文件夹（无需安装）。</li>
-          <li>双击 <span class="inline-code">迷你积木编程.exe</span> 启动。</li>
-          <li>左侧工具箱选积木拖入画布拼接，点「导出 Lua」保存为 <span class="inline-code">Script.lua</span>。</li>
+          <li>拖拽积木即可生成可运行的 Lua 代码，所见即所得</li>
+          <li>内置 22 个服务模块、600+ API 积木，覆盖大部分 UGC3.0 接口</li>
+          <li>172 个触发器事件，轻松绑定游戏逻辑</li>
+          <li>内置 27,466 个官方 ID 查询，道具/方块/生物随取随用</li>
+          <li>免安装便携版，解压即用</li>
         </ul>
-        <p style="color:var(--text-faint);font-size:13px;margin-top:10px;">在迷你世界 3.0 地图中创建脚本组件，把 Script.lua 内容粘贴进去即可运行。</p>
-      </div>
-    </section>
-
-    <!-- 生成示例 -->
-    <section class="section">
-      <div class="section-head">
-        <h2>生成示例</h2>
       </div>
       <div class="panel">
-        <h3>📜 拖入「当组件启动时」+「当玩家点击任意方块」</h3>
-        <p style="color:var(--text-dim);font-size:14px;margin-bottom:12px;">拼上 <span class="inline-code">Block.ReplaceBlock</span>（blockid=452，x/y/z = 事件参数）即可自动生成：</p>
-        <pre><code>local Script = {}
-
-function Script:OnStart()
-    self:AddTriggerEvent(TriggerEvent.PlayerClickBlock, self.PlayerClickBlock)
-end
-
-function Script:PlayerClickBlock(event)
-    Block:ReplaceBlock(452, event.x, event.y, event.z)
-end
-
-return Script</code></pre>
+        <h3>下载</h3>
+        <p style="margin-bottom:16px;">便携版（Windows 64 位）· 113 MB · 解压后运行 迷你积木编程.exe</p>
+        <a class="btn btn-primary" href="https://github.com/northye/portfolio/releases/download/v1.0.0/-win64-.zip" target="_blank" rel="noopener">⬇ 下载便携版</a>
+        <a class="btn btn-ghost" href="https://github.com/northye/portfolio" target="_blank" rel="noopener" style="margin-left:10px;">查看 GitHub 仓库</a>
       </div>
-    </section>
-
-    <!-- 技术说明 -->
-    <section class="section">
-      <div class="section-head">
-        <h2>技术说明</h2>
-      </div>
-      <div class="panel">
-        <h3>⚙️ 基于的开源技术</h3>
-        <ul>
-          <li><strong style="color:var(--text);">Google Blockly</strong> — 开源积木编辑器</li>
-          <li><strong style="color:var(--text);">Electron</strong> — 桌面应用壳</li>
-          <li><strong style="color:var(--text);">迷你世界 UGC3.0 脚本 Wiki</strong> — API 数据来源</li>
-          <li><strong style="color:var(--text);">sjy1218.com ID 查询</strong> — ID 库数据来源</li>
-        </ul>
-        <p style="color:var(--text-faint);font-size:13px;margin-top:12px;">注：本机无管理员权限，因此采用免安装的 dir 打包目标（win.target = "dir"），输出为可直接运行的文件夹，功能与安装版完全一致。</p>
-      </div>
-    </section>
+    </div>
   </main>
-
   <footer class="site-footer">
     <div class="container">
-      © 2026 · 我的作品集 · 用心做工具
+      © 2026 northye · 个人功能网站
+      <div class="links">
+        <a href="index.html">首页</a>
+        <a href="usefultools.html">实用工具</a>
+        <a href="artshare.html">作品集</a>
+        <a href="friendlink.html">友链</a>
+      </div>
     </div>
   </footer>
+  <button id="backTop" class="back-top" title="返回顶部">↑</button>
+  <script src="js/app.js"></script>
 </body>
 </html>
