@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>实用工具 · northye</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="index.html"><span class="logo">N</span>northye</a>
+      <ul class="nav-links">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="usefultools.html" class="active">实用工具</a></li>
+        <li><a href="filedownload.html">文件下载</a></li>
+        <li><a href="artshare.html">作品集</a></li>
+        <li><a href="friendlink.html">友链</a></li>
+        <li><a href="statistics.html">统计</a></li>
+        <li><a href="agreement.html">协议</a></li>
+        <li><button id="skinToggle" class="theme-toggle"><span class="dot"></span><span>纯白</span></button></li>
+        <li><button id="themeToggle" class="theme-toggle"><span class="dot"></span><span>浅色</span></button></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="site-main">
+    <section class="page-hero">
+      <div class="page-hero-inner container">
+        <h1>实用工具</h1>
+        <p class="desc">我常用的在线小工具集合，点击即可使用。</p>
+        <div class="meta-chips">
+          <span class="meta-chip">🧰 分类浏览</span>
+          <span class="meta-chip" id="toolsMeta">共 0 个</span>
+        </div>
+      </div>
+    </section>
+    <div class="container">
+      <div class="search-wrap">
+        <span class="search-icon">🔍</span>
+        <input id="toolSearch" type="search" placeholder="搜索工具..." />
+        <span class="search-kbd">Esc</span>
+        <div class="search-meta" id="toolMeta"></div>
+      </div>
+      <div class="filters" id="toolFilter"></div>
+      <div class="card-grid" id="toolGrid"></div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      © 2026 northye · 个人功能网站
+      <div class="links">
+        <a href="index.html">首页</a>
+        <a href="usefultools.html">实用工具</a>
+        <a href="artshare.html">作品集</a>
+        <a href="friendlink.html">友链</a>
+      </div>
+    </div>
+  </footer>
+  <button id="backTop" class="back-top" title="返回顶部">↑</button>
+  <script src="js/app.js"></script>
+  <script>
+    var tools = [
+      { icon: '🧱', title: '迷你积木编程', desc: '积木式 Lua 代码生成器（桌面版，跳转作品集）', tag: '迷你世界', href: 'artshare.html' },
+      { icon: '📜', title: 'Lua 转 迷你脚本', desc: '把 Lua 脚本包装为迷你世界标准结构', tag: '迷你世界', href: 'artshare.html' },
+      { icon: '🔍', title: '迷你世界 ID 查询', desc: '查询道具/方块/生物官方 ID', tag: '迷你世界', href: 'artshare.html' },
+      { icon: '🎨', title: '颜色转换器', desc: 'HEX / RGB / HSL 互转', tag: '通用', href: '#' },
+      { icon: '🔢', title: '进制转换', desc: '十进制 / 二进制 / 十六进制', tag: '通用', href: '#' },
+      { icon: '📏', title: '单位换算', desc: '长度 / 重量 / 温度换算', tag: '通用', href: '#' },
+      { icon: '⏱️', title: '时间戳转换', desc: 'Unix 时间戳与日期互转', tag: '通用', href: '#' },
+      { icon: '🗜️', title: '文本压缩', desc: '字符串压缩 / 解压', tag: '文本', href: '#' },
+      { icon: '🔗', title: 'URL 编解码', desc: 'URL 编码 / 解码', tag: '文本', href: '#' },
+      { icon: '📋', title: 'JSON 格式化', desc: 'JSON 美化 / 压缩 / 校验', tag: '文本', href: '#' }
+    ];
+    initSearchFilter({
+      searchId: 'toolSearch', filterId: 'toolFilter', gridId: 'toolGrid', metaId: 'toolMeta',
+      items: tools,
+      getText: function (it) { return it.title + ' ' + it.desc; },
+      getTag: function (it) { return it.tag; },
+      render: function (it) {
+        return '<a class="item-card" href="' + it.href + '">' +
+          '<div class="item-icon">' + it.icon + '</div>' +
+          '<div class="item-body"><div class="item-title">' + it.title + '</div><div class="item-desc">' + it.desc + '</div></div>' +
+          '</a>';
+      }
+    });
+  </script>
+</body>
+</html>
