@@ -1,15 +1,21 @@
-# 我的作品集 (Portfolio)
+# northye 个人功能网站
 
-这里是 **northye** 的个人作品集博客，托管在 GitHub Pages 上。
+模仿 sjy1218.com 风格的静态功能网站，托管在 GitHub Pages。
 
-## 作品
+## 页面
+- 首页 index.html
+- 实用工具 usefultools.html
+- 文件下载 filedownload.html
+- 作品集 artshare.html
+- 友链 friendlink.html
+- 统计 statistics.html
+- 用户协议 agreement.html
+- 项目详情 project-mini-block-lua.html
 
-### 🧱 迷你积木编程 (Mini Block Lua)
-- 基于 Google Blockly + Electron 的积木式 Lua 代码生成器
-- 用于为迷你世界 UGC3.0 编写脚本，拖拽积木即可自动生成可运行的 Lua 代码
-- 内置 22 个服务模块、600+ 个 API 积木、172 个触发器事件、27,466 个官方 ID
-- 免安装便携版：见 [Releases](https://github.com/northye/portfolio/releases) 下载
+## 特点
+- 浅色/深色主题切换 + 纯白/青绿山水皮肤
+- 搜索 + 分类筛选（纯前端）
+- 作品集卡片、友链卡片、统计卡
 
-## 访问
-
-- 博客首页: https://northye.github.io/portfolio/
+## 在线地址
+https://northye.github.io/portfolio/
