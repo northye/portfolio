@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>统计 · northye</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="index.html"><span class="logo">N</span>northye</a>
+      <ul class="nav-links">
+        <li><a href="index.html">首页</a></li>
+        <li><a href="usefultools.html">实用工具</a></li>
+        <li><a href="filedownload.html">文件下载</a></li>
+        <li><a href="artshare.html">作品集</a></li>
+        <li><a href="friendlink.html">友链</a></li>
+        <li><a href="statistics.html" class="active">统计</a></li>
+        <li><a href="agreement.html">协议</a></li>
+        <li><button id="skinToggle" class="theme-toggle"><span class="dot"></span><span>纯白</span></button></li>
+        <li><button id="themeToggle" class="theme-toggle"><span class="dot"></span><span>浅色</span></button></li>
+      </ul>
+    </nav>
+  </header>
+  <main class="site-main">
+    <section class="page-hero">
+      <div class="page-hero-inner container">
+        <h1>统计</h1>
+        <p class="desc">统计了网站所有信息，评论占比，以及热门文章和域名年龄。</p>
+      </div>
+    </section>
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card users">
+          <div class="stat-header"><div class="stat-icon">👤</div><div class="stat-title">注册用户</div></div>
+          <div class="stat-value" id="statUsers">-</div>
+        </div>
+        <div class="stat-card visits">
+          <div class="stat-header"><div class="stat-icon">👁️</div><div class="stat-title">总访问量</div></div>
+          <div class="stat-value" id="statVisits">-</div>
+        </div>
+        <div class="stat-card age">
+          <div class="stat-header"><div class="stat-icon">⏳</div><div class="stat-title">域名已运行</div></div>
+          <div class="stat-value" id="statAge">-</div>
+        </div>
+        <div class="stat-card posts">
+          <div class="stat-header"><div class="stat-icon">📄</div><div class="stat-title">文章/作品</div></div>
+          <div class="stat-value" id="statPosts">1<span class="stat-unit">篇</span></div>
+        </div>
+      </div>
+      <div class="panel" style="margin-top:22px;">
+        <h3>说明</h3>
+        <p>这是一个纯静态站点（GitHub Pages 托管），没有后端，因此无法统计真实的注册用户和访问量。以下数据为本地示例，接入统计服务后会自动更新。</p>
+      </div>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      © 2026 northye · 个人功能网站
+      <div class="links">
+        <a href="index.html">首页</a>
+        <a href="usefultools.html">实用工具</a>
+        <a href="artshare.html">作品集</a>
+        <a href="friendlink.html">友链</a>
+      </div>
+    </div>
+  </footer>
+  <button id="backTop" class="back-top" title="返回顶部">↑</button>
+  <script src="js/app.js"></script>
+  <script>
+    // 示例数据（标注"示例"），后续接统计服务可替换
+    var d = { users: 128, visits: 3456, ageDays: 42 };
+    document.getElementById('statUsers').textContent = d.users;
+    document.getElementById('statVisits').textContent = d.visits;
+    document.getElementById('statAge').textContent = d.ageDays + '<span class="stat-unit">天</span>';
+  </script>
+</body>
+</html>
