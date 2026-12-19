@@ -19,3 +19,7 @@
 
 ## 在线地址
 https://northye.github.io/portfolio/
+## 下载
+- 日常工坊 DailyKit：https://github.com/northye/dailykit （初版来源：skure）
+- DailyKit 插件集：https://github.com/northye/dailykit-plugins
+- 文件下载页里的 12 个插件 zip 同时放在 `downloads/dailykit-plugins/`，并备份在 GitHub Releases。

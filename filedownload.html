@@ -27,7 +27,7 @@
     <section class="page-hero">
       <div class="page-hero-inner container">
         <h1>文件下载</h1>
-        <p class="desc">我打包好的便携版工具，解压即用。</p>
+        <p class="desc">我打包好的便携版工具，解压即用。下面还放了「日常工坊 DailyKit」整包与它的 12 个可导入插件。</p>
         <div class="meta-chips">
           <span class="meta-chip">📥 免费下载</span>
           <span class="meta-chip" id="dlMeta">共 0 个</span>
@@ -59,9 +59,36 @@
   <button id="backTop" class="back-top" title="返回顶部">↑</button>
   <script src="js/app.js"></script>
   <script>
+    var GH_DAILYKIT = 'https://github.com/northye/dailykit';
+    var GH_PLUGINS = 'https://github.com/northye/dailykit-plugins';
+    var REL_PLUGINS = 'https://github.com/northye/dailykit-plugins/releases/download/v1.0.0/';
+    var PAGES_PLUGINS = 'downloads/dailykit-plugins/';
+
     var files = [
+      // ---- 日常工坊 DailyKit（整包）----
+      { icon: '🧰', title: '日常工坊 DailyKit 便携版 v1.0.0', desc: 'Windows 64 位 · 51.4 MB · 含 Python 运行时 + ffmpeg · 初版来源：skure', tag: '日常工坊', size: '51.4 MB', url: 'https://github.com/northye/dailykit/releases/download/v1.0.0/DailyKit-1.0.0-win64-portable.zip' },
+      { icon: '💾', title: '日常工坊 DailyKit 安装包 v1.0.0', desc: 'Windows 安装程序 · 39.2 MB · 初版来源：skure', tag: '日常工坊', size: '39.2 MB', url: 'https://github.com/northye/dailykit/releases/download/v1.0.0/DailyKit-Setup-v1.0.0.exe' },
+      { icon: '📦', title: '日常工坊 插件全集 v1.0.0（12 个 .zip 打包）', desc: '一次下载全部插件 + 开发文档 · 0.6 MB', tag: '日常工坊插件', size: '0.6 MB', url: REL_PLUGINS + 'dailykit-plugins-v1.0.0.zip' },
+      { icon: '📖', title: '日常工坊 插件开发文档', desc: '在 GitHub 上查看 docs/PLUGIN_DEV.md · 写新插件看这里', tag: '日常工坊插件', size: '在线文档', url: GH_PLUGINS + '/blob/main/docs/PLUGIN_DEV.md' },
+
+      // ---- 12 个插件（单包下载，指向博客同目录的 zip）----
+      { icon: '🎲', title: '插件 · 随机抽奖', desc: '转盘 / 直接生成，按「选项|权重」抽奖 · 28 KB', tag: '日常工坊插件', size: '28 KB', url: PAGES_PLUGINS + 'dailykit-lucky.zip' },
+      { icon: '🧮', title: '插件 · 计算器与函数图像', desc: '真分数排版、求导、解方程、不等式、多函数曲线 · 40 KB', tag: '日常工坊插件', size: '40 KB', url: PAGES_PLUGINS + 'dailykit-calculator.zip' },
+      { icon: '🧩', title: '插件 · 流程规则引擎', desc: '节点式规则：输入 → 判断 / 映射表 / 计算 / 随机 → 输出 · 48 KB', tag: '日常工坊插件', size: '48 KB', url: PAGES_PLUGINS + 'dailykit-flow.zip' },
+      { icon: '📝', title: '插件 · 便签', desc: '富文本、插图、画笔圈画、导出 PNG、多张分组 · 33 KB', tag: '日常工坊插件', size: '33 KB', url: PAGES_PLUGINS + 'dailykit-notes.zip' },
+      { icon: '🖼', title: '插件 · 图片编辑器', desc: '画笔 / 形状 / 抠图 / 贴图，导出透明 PNG · 32 KB', tag: '日常工坊插件', size: '32 KB', url: PAGES_PLUGINS + 'dailykit-paint.zip' },
+      { icon: '📅', title: '插件 · 农历日历', desc: '阴阳历、节气节日、日记心情、每年固定日期 · 31 KB', tag: '日常工坊插件', size: '31 KB', url: PAGES_PLUGINS + 'dailykit-calendar.zip' },
+      { icon: '📊', title: '插件 · 分级表与统计图', desc: '分级表拖拽归类 + 柱/折/组合/饼/雷达图 · 37 KB', tag: '日常工坊插件', size: '37 KB', url: PAGES_PLUGINS + 'dailykit-data.zip' },
+      { icon: '🖱', title: '插件 · 鼠标连点器', desc: '自定义间隔/按键/次数，全局停止热键 F6–F12 · 28 KB', tag: '日常工坊插件', size: '28 KB', url: PAGES_PLUGINS + 'dailykit-autoclicker.zip' },
+      { icon: '🚀', title: '插件 · 启动链', desc: '按顺序启动程序 / 打开文件夹 / 网址 / 命令 · 29 KB', tag: '日常工坊插件', size: '29 KB', url: PAGES_PLUGINS + 'dailykit-launch-chain.zip' },
+      { icon: '⌨', title: '插件 · 快捷键表', desc: '查看快捷键清单 · 27 KB', tag: '日常工坊插件', size: '27 KB', url: PAGES_PLUGINS + 'dailykit-shortcuts.zip' },
+      { icon: '🧱', title: '插件 · 积木编程', desc: 'Blockly 拖积木拼程序，本地沙箱运行 · 294 KB', tag: '日常工坊插件', size: '294 KB', url: PAGES_PLUGINS + 'dailykit-blocks.zip' },
+      { icon: '🎬', title: '插件 · 视频工坊', desc: '音量 / 剪切 / 插入 / 导出当前帧 / 时间轴成片 · 37 KB', tag: '日常工坊插件', size: '37 KB', url: PAGES_PLUGINS + 'dailykit-video.zip' },
+
+      // ---- 原有 ----
       { icon: '🧱', title: '迷你积木编程 便携版', desc: '积木式 Lua 代码生成器 · 113 MB · Windows 64位', tag: '迷你世界', size: '113 MB', url: 'https://github.com/northye/portfolio/releases/download/v1.0.0/-win64-.zip' }
     ];
+
     initSearchFilter({
       searchId: 'dlSearch', filterId: 'dlFilter', gridId: 'dlGrid', metaId: 'dlMeta2',
       items: files,
@@ -74,6 +101,10 @@
           '</a>';
       }
     });
+    (function () {
+      var m = document.getElementById('dlMeta');
+      if (m) m.textContent = '共 ' + files.length + ' 个';
+    })();
   </script>
 </body>
 </html>
